@@ -145,4 +145,9 @@ gradle-app.setting
 # Java heap dump
 *.hprof
 
+### application config ###
+.env
+application.yml
+application*.*
+
 # End of https://www.toptal.com/developers/gitignore/api/intellij+all,gradle,kotlin
